@@ -1,2 +1,264 @@
-# Multi-Terrain-Navigation-using-3D-LiDAR
-Robotics Project 
+<div align="center">
+<p align="center">
+<b>🌍 Multi-Terrain Navigation using 3D LiDAR (Simulation)</b>
+</p>
+  
+Terrain-Aware Autonomous Navigation using ROS 2, RTAB-Map, ugv_nav4d, Local Costmap & Nav2
+
+</div>
+<p align="center">
+  <b>Terrain-aware autonomous navigation for a Husky robot in a Gazebo simulation environment.</b>
+</p>
+
+📖 Overview
+
+This project implements a **terrain-aware autonomous navigation system** using **3D LiDAR and IMU** in the ROS 2 Jazzy ecosystem.
+
+The system uses 3D LiDAR to perceive the surrounding environment and RTAB-Map to generate a global point cloud map. The generated cloud map is processed using **ugv_nav4d** to create an MLS (Multi-Level Surface) map and perform terrain traversability analysis.
+
+Based on the traversability map, **ugv_nav4d generates a terrain-aware global path** that considers terrain conditions and robot motion constraints.
+
+In addition, a **local costmap pipeline** processes recent LiDAR observations to detect nearby and dynamically changing obstacles. The local obstacle information is provided to the **Nav2 Controller**, which follows the planned path while maintaining safe local navigation.
+
+The complete system is implemented and tested using a **Clearpath Husky robot in Gazebo simulation** across different terrain and obstacle conditions.
+
+---
+
+
+🚀 Features
+<br>
+✅ 3D LiDAR-based environment perception 
+<br>
+✅ IMU-assisted localization
+<br>
+✅ RTAB-Map SLAM
+<br>
+✅ Global Point Cloud Generation
+<br>
+✅ MLS Map Generation
+<br>
+✅ Traversability Map Generation
+<br>
+✅ Terrain-Aware Path Planning
+<br>
+✅ Local elevation mapping
+<br>
+✅ Local costmap generation
+<br>
+✅ Dynamic and local obstacle detection
+<br>
+✅ Obstacle clearing and costmap updates
+<br>
+✅ Nav2 Controller Integration
+<br>
+✅ Husky Robot Simulation
+<br>
+✅ Gazebo Simulation
+<br>
+✅ RViz Visualization
+<br>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/gifs/Slope_1-ezgif.com-video-to-gif-converter.gif" width="300" alt="Hilly Terrain">
+      <br>
+      <b>Hilly Terrain</b>
+    </td>
+     <td align="center">
+      <img src="assets/gifs/RoughTerrain-ezgif.com-video-to-gif-converter.gif" width="300" alt="Rough Terrain">
+      <br>
+      <b>Rough Terrain</b>
+    </td>
+    <td align="center">
+      <img src="assets/gifs/obstacalsAvoid-ezgif.com-video-to-gif-converter.gif" width="300" alt="Obstacal avoid">
+      <br>
+      <b>obstacles avoided</b>
+    </td>
+    <td align="center">
+      <img src="assets/gifs/Testing-ezgif.com-video-to-gif-converter.gif" width="300" alt="Dynamic Obstacal avoid">
+      <br>
+      <b>Dynamic Obstacles avoided</b>
+    </td>
+    
+  </tr>
+</table>
+
+<br>
+## 🛠️ Technologies Used
+
+| Category | Technology |
+|:---|:---|
+| 🖥️ Operating System | Ubuntu 24.04 |
+| 🤖 Robot Middleware | ROS 2 Jazzy |
+| 💻 Programming Language | C++, Python |
+| 🚜 Robot Platform | Clearpath Husky |
+| 🌐 Simulation | Gazebo |
+| 📡 Sensors | 3D LiDAR, IMU |
+| 🗺️ SLAM | RTAB-Map |
+| ☁️ Global Point Cloud | RTAB-Map Cloud Map |
+| 🏔️ Terrain Representation | MLS (Multi-Level Surface) Map |
+| 🚧 Traversability Analysis | `traversability_generator3d` |
+| 🧭 Global Path Planning | `ugv_nav4d` |
+| 🗺️ Local Elevation Mapping | `elevation_mapping_ros2` |
+| 🚧 Local Obstacle Handling | Nav2 Local Costmap |
+| 🎮 Motion Control | Nav2 Controller |
+| 📊 Visualization | RViz2 |
+| 📦 Build System | Colcon |
+| 🔧 Version Control | Git & GitHub |
+
+<br>
+<br>
+<br>
+
+🏗️ System Architecture
+<br>
+<br>
+<img src="assets/images/SystemArchitecture.png" width="900" alt="System Architecture">
+
+<br>
+<br>
+<br>
+
+
+
+## 🔄 Navigation Pipeline
+
+The navigation system consists of the following major stages:
+
+### 1. 3D LiDAR Perception
+
+The 3D LiDAR continuously scans the environment and generates point cloud data containing information about terrain surfaces and obstacles.
+
+### 2. IMU Integration
+
+The IMU provides orientation information that supports robot localization and improves the consistency of the mapping process.
+
+### 3. RTAB-Map
+
+RTAB-Map performs SLAM and generates a continuously updated global point cloud map of the simulated environment.
+
+### 4. MLS Map Generation
+
+The global point cloud is processed by `ugv_nav4d` to represent the terrain as an MLS map.
+
+### 5. Traversability Analysis
+
+The terrain is analyzed based on properties such as:
+
+- Slope
+- Step height
+- Surface variation
+- Obstacles
+- Robot motion constraints
+
+The result is a traversability map containing safe and non-traversable regions.
+
+### 6. Terrain-Aware Path Planning
+
+`ugv_nav4d` uses the traversability map to generate a safe and feasible global path from the robot's current position to the target.
+
+### 7. Local Costmap
+
+Recent 3D LiDAR observations are processed using the local elevation and costmap pipeline.
+
+The local costmap provides updated information about nearby obstacles, including obstacles that appear or move during navigation.
+
+### 8. Nav2 Controller
+
+The Nav2 Controller follows the global path generated by `ugv_nav4d` and generates velocity commands for the Husky robot.
+
+The local costmap provides additional local obstacle information during path execution.
+
+---
+
+## 🚧 Dynamic Obstacle Handling
+
+The system uses a **3D LiDAR-based local costmap** to handle nearby and dynamically changing obstacles.
+
+```text
+3D LiDAR
+   │
+   ▼
+Local Elevation Map
+   │
+   ▼
+Traversability Filters
+   │
+   ▼
+Local Obstacle Detection
+   │
+   ▼
+Costmap Converter
+   │
+   ▼
+Nav2 Local Costmap
+   │
+   ▼
+Nav2 Controller
+```
+
+The local costmap is continuously updated using recent sensor observations. When an obstacle is detected near the robot, the corresponding region is marked in the local costmap and an inflation area can be applied to maintain a safety margin.
+
+When the obstacle moves away, the local costmap can clear outdated obstacle information using the configured clearing mechanisms.
+
+This allows the robot to combine:
+
+- **Global terrain-aware planning** using `ugv_nav4d`
+- **Local obstacle handling** using the Nav2 local costmap
+- **Path execution** using the Nav2 Controller
+
+---
+
+
+🌄 Terrain Tested
+
+The navigation system is tested in different simulated environments:
+
+- 🟩 Flat Terrain
+- 🟫 Sloped / Hilly Terrain
+- 🟧 Rough / Uneven Terrain
+- 🟥 Static Obstacle Environment
+- 🟨 Dynamic Obstacle Environment
+<br>
+<br>
+📦 Dependencies
+-ROS 2 Jazzy
+<br>
+-Gazebo
+<br>
+-RTAB-Map
+<br>
+-ugv_nav4d
+<br>
+-traversability_generator3d
+<br>
+- elevation_mapping_ros2
+<br>
+-PCL
+<br>
+-Eigen3
+<br>
+-CGAL
+<br>
+-RViz2
+<br>
+<br>
+
+👨‍💻 Author
+
+Balasubramaniyan K
+<br>
+💼 ROS 2 | Gazebo | RTAB-Map | LiDAR | Autonomous Navigation
+<br>
+🌐 GitHub: https://github.com/Balasubramaniyank
+<br>
+📧 Email: subramaniyankbala@gmail.com
+<br>
+<br>
+<div align="center">
+⭐ If you found this project useful, consider giving it a Star!
+
+Built with ❤️ using ROS 2, RTAB-Map, ugv_nav4d, and Gazebo
+
+</div>
