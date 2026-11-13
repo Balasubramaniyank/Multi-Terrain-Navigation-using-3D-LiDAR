@@ -1,0 +1,12 @@
+{
+  "package_name": "kindr_msgs",
+  "output_dir": "/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_msgs/rosidl_generator_type_description/kindr_msgs",
+  "idl_tuples": [
+    "/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_msgs/rosidl_adapter/kindr_msgs:msg/VectorAtPosition.idl"
+  ],
+  "include_paths": [
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

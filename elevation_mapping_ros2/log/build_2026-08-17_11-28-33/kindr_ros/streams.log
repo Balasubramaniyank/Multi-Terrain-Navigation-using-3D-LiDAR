@@ -1,0 +1,96 @@
+[0.012s] Invoking command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros -DCMAKE_INSTALL_PREFIX=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros
+[0.066s] -- The C compiler identification is GNU 13.3.0
+[0.114s] -- The CXX compiler identification is GNU 13.3.0
+[0.130s] -- Detecting C compiler ABI info
+[0.213s] -- Detecting C compiler ABI info - done
+[0.221s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.221s] -- Detecting C compile features
+[0.221s] -- Detecting C compile features - done
+[0.231s] -- Detecting CXX compiler ABI info
+[0.317s] -- Detecting CXX compiler ABI info - done
+[0.324s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.324s] -- Detecting CXX compile features
+[0.325s] -- Detecting CXX compile features - done
+[0.331s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.458s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.582s] -- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+[0.644s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.662s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.683s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.704s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.755s] -- Found kindr: 1.3.24 (/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/share/kindr/cmake)
+[0.770s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.884s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.886s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.966s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.966s] -- Found Threads: TRUE  
+[0.973s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.973s] -- Configured cppcheck include dirs: /home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/include
+[0.973s] -- Configured cppcheck exclude dirs and/or files: 
+[0.974s] -- Added test 'lint_cmake' to check CMake code style
+[0.976s] -- Added test 'uncrustify' to check C / C++ code style
+[0.976s] -- Configured uncrustify additional arguments: 
+[0.976s] -- Added test 'xmllint' to check XML markup files
+[0.980s] -- Configuring done (1.0s)
+[0.992s] -- Generating done (0.0s)
+[0.997s] -- Build files have been written to: /home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros
+[1.003s] Invoked command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros' returned '0': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros -DCMAKE_INSTALL_PREFIX=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros
+[1.004s] Invoking command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros -- -j16 -l16
+[1.051s] [  9%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[1.051s] [ 18%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[1.540s] [ 27%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[1.576s] [ 27%] Built target gtest_main
+[3.520s] [ 36%] [32m[1mLinking CXX static library libgtest.a[0m
+[3.587s] [ 36%] Built target gtest
+[3.610s] [ 63%] [32mBuilding CXX object test/CMakeFiles/kindr_ros-test.dir/test_main.cpp.o[0m
+[3.610s] [ 63%] [32mBuilding CXX object test/CMakeFiles/kindr_ros-test.dir/TfConventionTest.cpp.o[0m
+[3.610s] [ 63%] [32mBuilding CXX object test/CMakeFiles/kindr_ros-test.dir/RosGeometryMsgPhysicalQuantitiesTest.cpp.o[0m
+[3.610s] [ 72%] [32mBuilding CXX object test/CMakeFiles/kindr_ros-test.dir/RosTfPoseTest.cpp.o[0m
+[3.610s] [ 81%] [32mBuilding CXX object test/CMakeFiles/kindr_ros-test.dir/RosGeometryMsgPoseTest.cpp.o[0m
+[3.611s] [ 90%] [32mBuilding CXX object test/CMakeFiles/kindr_ros-test.dir/RosGeometryMsgRotationTest.cpp.o[0m
+[4.856s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:[m[K In static member function ‘[01m[Kstatic void kindr::RotationConversion<tf2::Quaternion, tf2::Vector3, double>::[01;32m[KconvertToVelocityVector[m[K(Vector&, Rotation&, const Eigen::Matrix<double, 3, 1>&)[m[K’:
+[4.856s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:41:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krot[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.856s]    41 |     Vector & out, [01;35m[KRotation & rot[m[K,
+[4.856s]       |                   [01;35m[K~~~~~~~~~~~^~~[m[K
+[4.866s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:[m[K In static member function ‘[01m[Kstatic void kindr::RotationConversion<tf2::Matrix3x3, tf2::Vector3, double>::[01;32m[KconvertToOtherVelocityVector[m[K(Vector&, Rotation&, const Eigen::Matrix<double, 3, 1>&)[m[K’:
+[4.867s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:100:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krot[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.867s]   100 |     Vector & out, [01;35m[KRotation & rot[m[K,
+[4.867s]       |                   [01;35m[K~~~~~~~~~~~^~~[m[K
+[4.900s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:[m[K In member function ‘[01m[Kvirtual void RosTfPoseEigen_convertFromRosTf_Test::[01;32m[KTestBody[m[K()[m[K’:
+[4.901s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:95:16:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[KtfTestVectorTransformed1[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[4.901s]    95 |   tf2::Vector3 [01;35m[KtfTestVectorTransformed1[m[K =
+[4.901s]       |                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.905s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:[m[K In member function ‘[01m[Kvirtual void RosTfPoseEigen_convertToRosTf_Test::[01;32m[KTestBody[m[K()[m[K’:
+[4.905s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:178:21:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[KtestVector1Transformed[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[4.905s]   178 |   kindr::Position3D [01;35m[KtestVector1Transformed[m[K = pose.transform(testVector1);
+[4.905s]       |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.399s] [100%] [32m[1mLinking CXX executable kindr_ros-test[0m
+[6.536s] [100%] Built target kindr_ros-test
+[6.548s] Invoked command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros' returned '0': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros -- -j16 -l16
+[6.549s] Invoking command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros
+[6.556s] -- Install configuration: ""
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros/RosTfPose.hpp
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros/RosGeometryMsgTwist.hpp
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros/kindr_ros.hpp
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros/RosGeometryMsgRotation.hpp
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros/RosGeometryMsgPose.hpp
+[6.556s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/include/kindr_ros/RosGeometryMsgPhysicalQuantities.hpp
+[6.557s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/ament_index/resource_index/package_run_dependencies/kindr_ros
+[6.557s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/ament_index/resource_index/parent_prefix_path/kindr_ros
+[6.557s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/environment/ament_prefix_path.sh
+[6.557s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/environment/ament_prefix_path.dsv
+[6.557s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/environment/path.sh
+[6.557s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/environment/path.dsv
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/local_setup.bash
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/local_setup.sh
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/local_setup.zsh
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/local_setup.dsv
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/package.dsv
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/ament_index/resource_index/packages/kindr_ros
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.558s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.559s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/cmake/kindr_rosConfig.cmake
+[6.559s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/cmake/kindr_rosConfig-version.cmake
+[6.559s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/package.xml
+[6.562s] Invoked command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros' returned '0': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_ros

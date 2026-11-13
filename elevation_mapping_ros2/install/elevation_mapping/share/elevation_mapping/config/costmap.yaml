@@ -1,0 +1,13 @@
+grid_map_visualization:
+  ros__parameters:
+    grid_map_topic: output_trav
+    grid_map_visualizations: [traversability_costmap]
+
+    traversability_costmap:
+      type: occupancy_grid
+      params:
+        layer: traversability_cost
+        data_min: 0.0   # traversability_cost = 0.0 -> occupancy 0   (free / safe)
+        data_max: 1.0   # traversability_cost = 1.0 -> occupancy 100 (occupied / unsafe)
+        set_map_frame: true
+        map_frame_id: "map"

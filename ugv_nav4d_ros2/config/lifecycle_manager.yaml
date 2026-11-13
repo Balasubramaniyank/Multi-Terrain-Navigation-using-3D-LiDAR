@@ -1,0 +1,6 @@
+lifecycle_manager_controller:
+  ros__parameters:
+    use_sim_time: true
+    autostart: true
+    node_names:
+      - controller_server

@@ -1,0 +1,84 @@
+ugv_nav4d_ros2:
+  ros__parameters:
+    # ============ MAP PARAMETERS ============
+    
+    spline_resolution_distance: 0.05
+    read_pose_from_topic: false
+    load_mls_from_file: true
+    mls_file_type: "bin"
+    mls_file_path: '/home/arz-1028/multiTerrainNav_ws/flatSurface_1.mls'
+    mls_gap_size: 0.3
+    robot_frame: base_link
+    world_frame: odom                                         
+    grid_resolution: 0.3
+    dist_max_x: 35
+    dist_max_y: 35
+    dist_min_x: -35
+    dist_min_y: -35
+    dist_max_z: 70
+    dist_min_z: -70
+    dumpOnError: false
+    dumpOnSuccess: false
+    initialPatchRadius: 0.0
+    maxMotionCurveLength: 1.3
+    minTurningRadius: 0.4
+    multiplierBackward: 2.0
+    multiplierBackwardTurn: 2.0
+    multiplierForward: 1.0
+    multiplierForwardTurn: 1.5
+    multiplierLateral: 2.0
+    multiplierLateralCurve: 2.0
+    multiplierPointTurn: 1.0
+    translationSpeed: 0.3
+    rotationSpeed: 0.7
+    searchProgressSteps: 0.05
+    searchRadius: 4.0
+    
+   
+    spline_sampling_resolution: 0.03
+    remove_goal_offset: true
+    remove_start_offset: true
+
+    # ============ PLANNER PARAMETERS ============
+    epsilonSteps: 1        # was 2 — faster planning
+    initialEpsilon: 32     # was 64 — less strict
+    numThreads: 32
+    planningTime: 15000000 # was 14000000 — faster timeout
+
+    # ============ MOTION PRIMITIVE PARAMETERS ============
+    cellSkipFactor: 0.03  # was 0.1 — skip more cells
+    destinationCircleRadius: 8
+    generateBackwardMotions: true
+    generateForwardMotions: true
+    generateLateralMotions: false
+    generatePointTurnMotions: true
+    numAngles: 32         # was 16 — fewer angles
+    numEndAngles: 10        # was 8
+    splineOrder: 4         # was 4 — simpler curves
+    # obstacleInflationMultiplier removed from here
+    obstacleThresholdCost: 1.0
+    startAngleCostWeight: 1.0
+    startAngleTolerance: 0.2
+    startNodeCostWeight: 1.0
+
+    # ============ TRAVERSABILITY GENERATOR PARAMETERS ============
+    allowForwardDownhill: true
+    costFunctionDist: 1.0
+    distToGround: 0.132
+    enableInclineLimitting: false
+    inclineLimittingLimit: 0.2     
+    inclineLimittingMinSlope: 0.1 
+    initialPatchVariance: 0.005     # small variance for clean initial patch
+    maxSlope: 0.9
+    maxStepHeight: 0.7
+    minTraversablePercentage: 0.3  
+    robotHeight: 0.75               
+    robotSizeX: 0.3
+    robotSizeY: 0.69
+    slopeMetric: "NONE"
+    slopeMetricScale: 1.0
+    obstacleInflationMultiplier: 2.1
+
+    # ============ TRAJECTORY EXTENSION ============
+    extend_trajectory: true
+    extension_distance: 2.0

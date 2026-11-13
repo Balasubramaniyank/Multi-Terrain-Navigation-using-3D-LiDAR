@@ -1,0 +1,52 @@
+[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  CMake variable FLANN_ROOT is set to:
+
+    /usr
+
+  For compatibility, find_package is ignoring the variable, but code in a
+  .cmake module might still use it.
+Call Stack (most recent call first):
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+  /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+  /opt/ros/jazzy/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+  /opt/ros/jazzy/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+  /opt/ros/jazzy/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+  CMakeLists.txt:27 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[33mCMake Warning (dev) at CMakeLists.txt:42 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable PCL_ROOT is set to:
+
+    /usr
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/input_sources/Input.cpp:[m[K In member function ‘[01m[Kbool elevation_mapping::Input::[01;32m[Kconfigure[m[K(std::string&, const std::string&, const elevation_mapping::SensorProcessorBase::GeneralParameters&)[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/input_sources/Input.cpp:20:72:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsourceConfigurationName[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   20 | bool Input::configure(std::string& inputSourceName, [01;35m[Kconst std::string& sourceConfigurationName[m[K, const SensorProcessorBase::GeneralParameters& generalSensorProcessorParameters) {
+      |                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/test/input_sources/InputSourcesTest.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K assertSuccessAndNumberOfSources[m[K(const std::string&, bool, uint32_t)[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/test/input_sources/InputSourcesTest.cpp:18:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksuccess[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   18 |   bool [01;35m[Ksuccess[m[K = inputSourceManager.configureFromRos(inputConfiguration);
+      |        [01;35m[K^~~~~~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/test/input_sources/InputSourcesTest.cpp:15:89:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsuccessExpected[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   15 | static void assertSuccessAndNumberOfSources(const std::string& inputConfiguration, [01;35m[Kbool successExpected[m[K,
+      |                                                                                    [01;35m[K~~~~~^~~~~~~~~~~~~~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/voxel_filter_node.cpp:[m[K In member function ‘[01m[Kvoid PointCloudVoxelFilter::[01;32m[KcloudCallback[m[K(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/voxel_filter_node.cpp:45:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kleaf_size[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+   45 |     [01;35m[Kvoxel_filter.setLeafSize(leaf_size, leaf_size, leaf_size)[m[K;
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/voxel_filter_node.cpp:34:12:[m[K [01;36m[Knote: [m[K‘[01m[Kleaf_size[m[K’ was declared here
+   34 |     double [01;36m[Kleaf_size[m[K;
+      |            [01;36m[K^~~~~~~~~[m[K

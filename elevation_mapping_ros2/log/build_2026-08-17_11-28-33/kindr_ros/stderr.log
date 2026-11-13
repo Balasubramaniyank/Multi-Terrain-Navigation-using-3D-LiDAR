@@ -1,0 +1,16 @@
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:[m[K In static member function ‘[01m[Kstatic void kindr::RotationConversion<tf2::Quaternion, tf2::Vector3, double>::[01;32m[KconvertToVelocityVector[m[K(Vector&, Rotation&, const Eigen::Matrix<double, 3, 1>&)[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:41:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krot[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   41 |     Vector & out, [01;35m[KRotation & rot[m[K,
+      |                   [01;35m[K~~~~~~~~~~~^~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:[m[K In static member function ‘[01m[Kstatic void kindr::RotationConversion<tf2::Matrix3x3, tf2::Vector3, double>::[01;32m[KconvertToOtherVelocityVector[m[K(Vector&, Rotation&, const Eigen::Matrix<double, 3, 1>&)[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/TfConventionTest.cpp:100:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Krot[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  100 |     Vector & out, [01;35m[KRotation & rot[m[K,
+      |                   [01;35m[K~~~~~~~~~~~^~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:[m[K In member function ‘[01m[Kvirtual void RosTfPoseEigen_convertFromRosTf_Test::[01;32m[KTestBody[m[K()[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:95:16:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[KtfTestVectorTransformed1[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+   95 |   tf2::Vector3 [01;35m[KtfTestVectorTransformed1[m[K =
+      |                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:[m[K In member function ‘[01m[Kvirtual void RosTfPoseEigen_convertToRosTf_Test::[01;32m[KTestBody[m[K()[m[K’:
+[01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_ros/test/RosTfPoseTest.cpp:178:21:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[KtestVector1Transformed[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  178 |   kindr::Position3D [01;35m[KtestVector1Transformed[m[K = pose.transform(testVector1);
+      |                     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~[m[K

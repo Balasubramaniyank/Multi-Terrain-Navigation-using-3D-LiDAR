@@ -1,0 +1,6 @@
+{
+  "package_name": "kindr_msgs",
+  "non_idl_tuples": [
+    "/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_msgs:msg/VectorAtPosition.msg"
+  ]
+}

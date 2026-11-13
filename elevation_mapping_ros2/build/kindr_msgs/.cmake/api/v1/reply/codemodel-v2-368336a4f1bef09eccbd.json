@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-2fbde61dc1750bf2ad53.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "kindr_msgs__py",
+					"jsonFile" : "directory-kindr_msgs__py-e9fa80a2249aeb3d2926.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_msgs/kindr_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "kindr_msgs__rs",
+					"jsonFile" : "directory-kindr_msgs__rs-9e1268fc096d644990a9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_msgs/kindr_msgs__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "kindr_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_kindr_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_kindr_msgs_egg-3083806dbf4cb1b11f9f.json",
+					"name" : "ament_cmake_python_build_kindr_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_kindr_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_kindr_msgs-2571b91f7457295ff120.json",
+					"name" : "ament_cmake_python_copy_kindr_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs-c86fff86211dac5f60bd.json",
+					"name" : "kindr_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__cpp-7477ddb52d60024c5900.json",
+					"name" : "kindr_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "kindr_msgs__py::@a87c3cd85bbb18a4b573",
+					"jsonFile" : "target-kindr_msgs__py-8bc24f7e6423cd4601b3.json",
+					"name" : "kindr_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_generator_c-edac5ebe8223a20ba2b7.json",
+					"name" : "kindr_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_generator_py-e48b733e87cd8ba3592c.json",
+					"name" : "kindr_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_generator_type_description-2901288e74cdab335542.json",
+					"name" : "kindr_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_typesupport_c-69ddd2b975d56571219e.json",
+					"name" : "kindr_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_typesupport_cpp-f1f41ab01c0d9684eab2.json",
+					"name" : "kindr_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_typesupport_fastrtps_c-b528b22d345dd44f0f4a.json",
+					"name" : "kindr_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_typesupport_fastrtps_cpp-475465c394048e776b1c.json",
+					"name" : "kindr_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_typesupport_introspection_c-d2830fe53f411fcbcbb5.json",
+					"name" : "kindr_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs__rosidl_typesupport_introspection_cpp-87a5c7846ee94f78410b.json",
+					"name" : "kindr_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "kindr_msgs__rs::@d934ba3f4c5cd6ab8c23",
+					"jsonFile" : "target-kindr_msgs__rs-e661f2a5e10a0a2e60fd.json",
+					"name" : "kindr_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs_s__rosidl_typesupport_c-6028e898dfb25ded0c2f.json",
+					"name" : "kindr_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs_s__rosidl_typesupport_fastrtps_c-82ad6bbbf55d61871243.json",
+					"name" : "kindr_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs_s__rosidl_typesupport_introspection_c-d1461d1814b5355a9858.json",
+					"name" : "kindr_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "kindr_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-kindr_msgs_uninstall-a05cae679c919b69664f.json",
+					"name" : "kindr_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-92ae9f46cd4bb451b16a.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/arz-1028/elevation_map/elevation_mapping_ros2/build/kindr_msgs",
+		"source" : "/home/arz-1028/elevation_map/elevation_mapping_ros2/kindr_ros/kindr_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

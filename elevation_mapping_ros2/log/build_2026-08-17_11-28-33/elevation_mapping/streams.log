@@ -1,0 +1,229 @@
+[0.010s] Invoking command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping -DCMAKE_INSTALL_PREFIX=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping
+[0.057s] -- The C compiler identification is GNU 13.3.0
+[0.107s] -- The CXX compiler identification is GNU 13.3.0
+[0.124s] -- Detecting C compiler ABI info
+[0.201s] -- Detecting C compiler ABI info - done
+[0.207s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.207s] -- Detecting C compile features
+[0.208s] -- Detecting C compile features - done
+[0.217s] -- Detecting CXX compiler ABI info
+[0.305s] -- Detecting CXX compiler ABI info - done
+[0.312s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.312s] -- Detecting CXX compile features
+[0.312s] -- Detecting CXX compile features - done
+[0.317s] -- Found grid_map_costmap_2d: 2.2.2 (/opt/ros/jazzy/share/grid_map_costmap_2d/cmake)
+[0.442s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.602s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.616s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.632s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.650s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.884s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.888s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.996s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.015s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.036s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.359s] -- Found eigen3_cmake_module: 0.3.1 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[1.360s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.360s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.530s] -- Found grid_map_ros: 2.2.2 (/opt/ros/jazzy/share/grid_map_ros/cmake)
+[1.629s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[1.636s] -- Found kindr: 1.3.24 (/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/share/kindr/cmake)
+[1.637s] -- Found kindr_ros: 0.3.1 (/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros/share/kindr_ros/cmake)
+[1.643s] -- Found pcl_ros: 2.6.4 (/opt/ros/jazzy/share/pcl_ros/cmake)
+[1.715s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[1.715s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[1.715s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[1.715s]   cmake_policy command to set the policy and suppress this warning.
+[1.715s] 
+[1.715s]   CMake variable FLANN_ROOT is set to:
+[1.715s] 
+[1.715s]     /usr
+[1.715s] 
+[1.715s]   For compatibility, find_package is ignoring the variable, but code in a
+[1.715s]   .cmake module might still use it.
+[1.715s] Call Stack (most recent call first):
+[1.715s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[1.715s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[1.716s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[1.716s]   /opt/ros/jazzy/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.716s]   /opt/ros/jazzy/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[1.716s]   /opt/ros/jazzy/share/pcl_ros/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.716s]   /opt/ros/jazzy/share/pcl_ros/cmake/pcl_rosConfig.cmake:41 (include)
+[1.716s]   CMakeLists.txt:27 (find_package)
+[1.716s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.716s] [0m
+[1.717s] -- Found flann version 1.9.2
+[1.984s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[1.984s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+[3.222s] -- Checking for module 'libusb-1.0'
+[3.237s] --   Found libusb-1.0, version 1.0.27
+[3.276s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[3.276s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.335s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.337s] -- Found Pcap: /usr/lib/x86_64-linux-gnu/libpcap.so  
+[3.347s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[3.362s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+[3.708s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.714s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.058s] -- Found Qhull version 8.0.2
+[4.399s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.732s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[4.733s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[4.734s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[4.735s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[4.735s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[4.736s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[4.736s] -- Found PCL_2D: /usr/include/pcl-1.14  
+[4.737s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.14  
+[4.738s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[4.739s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[4.740s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[4.741s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[4.742s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[4.743s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[4.743s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[4.744s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[4.745s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[4.746s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[4.747s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[4.748s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[4.749s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.14  
+[4.749s] -- Found PCL_MODELER: /usr/include/pcl-1.14  
+[4.750s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.14  
+[4.750s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[4.752s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[4.777s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system thread 
+[4.779s] [33mCMake Warning (dev) at CMakeLists.txt:42 (find_package):
+[4.779s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[4.779s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[4.779s]   command to set the policy and suppress this warning.
+[4.779s] 
+[4.779s]   CMake variable PCL_ROOT is set to:
+[4.779s] 
+[4.779s]     /usr
+[4.779s] 
+[4.780s]   For compatibility, CMake is ignoring the variable.
+[4.780s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.780s] [0m
+[4.787s] -- Found Threads: TRUE  
+[4.920s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.923s] -- Found ament_cmake_gtest: 2.5.6 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[5.000s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[5.023s] -- Configuring done (5.0s)
+[5.303s] -- Generating done (0.2s)
+[5.327s] -- Build files have been written to: /home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping
+[5.352s] Invoked command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping' returned '0': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping -DCMAKE_INSTALL_PREFIX=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping
+[5.353s] Invoking command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping -- -j16 -l16
+[5.406s] [ 10%] [32mBuilding CXX object CMakeFiles/elevation_mapping_pcl_types.dir/src/PointXYZRGBConfidenceRatio.cpp.o[0m
+[5.407s] [ 14%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[5.407s] [ 14%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[5.407s] [ 14%] [32mBuilding CXX object CMakeFiles/grid_map_to_costmap_node.dir/src/grid_map_to_costmap_node.cpp.o[0m
+[5.407s] [ 17%] [32mBuilding CXX object CMakeFiles/listener.dir/src/test.cpp.o[0m
+[5.988s] [ 21%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[6.025s] [ 21%] Built target gtest_main
+[11.884s] [ 25%] [32m[1mLinking CXX static library libelevation_mapping_pcl_types.a[0m
+[11.922s] [ 25%] Built target elevation_mapping_pcl_types
+[11.949s] [ 32%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/sensor_processors/StereoSensorProcessor.cpp.o[0m
+[11.949s] [ 32%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/sensor_processors/LaserSensorProcessor.cpp.o[0m
+[11.949s] [ 35%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/ElevationMap.cpp.o[0m
+[11.949s] [ 39%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/RobotMotionMapUpdater.cpp.o[0m
+[11.949s] [ 42%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/sensor_processors/StructuredLightSensorProcessor.cpp.o[0m
+[11.949s] [ 46%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/input_sources/InputSourceManager.cpp.o[0m
+[11.949s] [ 50%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/ElevationMapping.cpp.o[0m
+[11.950s] [ 53%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/sensor_processors/PerfectSensorProcessor.cpp.o[0m
+[11.950s] [ 57%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/sensor_processors/SensorProcessorBase.cpp.o[0m
+[11.950s] [ 60%] [32mBuilding CXX object CMakeFiles/elevation_mapping_library.dir/src/input_sources/Input.cpp.o[0m
+[12.630s] [ 64%] [32m[1mLinking CXX static library libgtest.a[0m
+[12.705s] [ 64%] Built target gtest
+[14.814s] [ 67%] [32m[1mLinking CXX executable listener[0m
+[15.904s] [ 67%] Built target listener
+[18.051s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/input_sources/Input.cpp:[m[K In member function ‘[01m[Kbool elevation_mapping::Input::[01;32m[Kconfigure[m[K(std::string&, const std::string&, const elevation_mapping::SensorProcessorBase::GeneralParameters&)[m[K’:
+[18.051s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/input_sources/Input.cpp:20:72:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsourceConfigurationName[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.051s]    20 | bool Input::configure(std::string& inputSourceName, [01;35m[Kconst std::string& sourceConfigurationName[m[K, const SensorProcessorBase::GeneralParameters& generalSensorProcessorParameters) {
+[18.051s]       |                                                     [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[22.257s] [ 71%] [32m[1mLinking CXX executable grid_map_to_costmap_node[0m
+[23.014s] [ 71%] Built target grid_map_to_costmap_node
+[35.419s] [ 75%] [32m[1mLinking CXX static library libelevation_mapping_library.a[0m
+[35.480s] [ 75%] Built target elevation_mapping_library
+[35.504s] [ 85%] [32mBuilding CXX object CMakeFiles/voxel_filter_node.dir/src/voxel_filter_node.cpp.o[0m
+[35.504s] [ 85%] [32mBuilding CXX object CMakeFiles/test_elevation_mapping_input_sources.dir/test/input_sources/test_input_sources.cpp.o[0m
+[35.504s] [ 85%] [32mBuilding CXX object CMakeFiles/test_elevation_mapping_input_sources.dir/test/input_sources/InputSourcesTest.cpp.o[0m
+[35.504s] [ 89%] [32mBuilding CXX object CMakeFiles/elevation_mapping.dir/src/elevation_mapping_node.cpp.o[0m
+[40.024s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/test/input_sources/InputSourcesTest.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K assertSuccessAndNumberOfSources[m[K(const std::string&, bool, uint32_t)[m[K’:
+[40.024s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/test/input_sources/InputSourcesTest.cpp:18:8:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksuccess[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[40.024s]    18 |   bool [01;35m[Ksuccess[m[K = inputSourceManager.configureFromRos(inputConfiguration);
+[40.024s]       |        [01;35m[K^~~~~~~[m[K
+[40.024s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/test/input_sources/InputSourcesTest.cpp:15:89:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KsuccessExpected[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[40.024s]    15 | static void assertSuccessAndNumberOfSources(const std::string& inputConfiguration, [01;35m[Kbool successExpected[m[K,
+[40.024s]       |                                                                                    [01;35m[K~~~~~^~~~~~~~~~~~~~~[m[K
+[42.627s] [ 92%] [32m[1mLinking CXX executable elevation_mapping[0m
+[43.638s] [ 92%] Built target elevation_mapping
+[46.316s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/voxel_filter_node.cpp:[m[K In member function ‘[01m[Kvoid PointCloudVoxelFilter::[01;32m[KcloudCallback[m[K(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)[m[K’:
+[46.316s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/voxel_filter_node.cpp:45:29:[m[K [01;35m[Kwarning: [m[K‘[01m[Kleaf_size[m[K’ may be used uninitialized [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmaybe-uninitialized-Wmaybe-uninitialized]8;;[m[K]
+[46.316s]    45 |     [01;35m[Kvoxel_filter.setLeafSize(leaf_size, leaf_size, leaf_size)[m[K;
+[46.316s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[46.316s] [01m[K/home/arz-1028/elevation_map/elevation_mapping_ros2/elevation_mapping/src/voxel_filter_node.cpp:34:12:[m[K [01;36m[Knote: [m[K‘[01m[Kleaf_size[m[K’ was declared here
+[46.317s]    34 |     double [01;36m[Kleaf_size[m[K;
+[46.317s]       |            [01;36m[K^~~~~~~~~[m[K
+[46.705s] [ 96%] [32m[1mLinking CXX executable voxel_filter_node[0m
+[47.615s] [ 96%] Built target voxel_filter_node
+[48.842s] [100%] [32m[1mLinking CXX executable test_elevation_mapping_input_sources[0m
+[49.614s] [100%] Built target test_elevation_mapping_input_sources
+[49.625s] Invoked command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping' returned '0': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping -- -j16 -l16
+[49.629s] Invoking command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping
+[49.636s] -- Install configuration: "Release"
+[49.636s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/libelevation_mapping_pcl_types.a
+[49.637s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/libelevation_mapping_library.a
+[49.639s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/elevation_mapping
+[49.641s] -- Set non-toolchain portion of runtime path of "/home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/elevation_mapping" to ""
+[49.641s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/listener
+[49.642s] -- Set non-toolchain portion of runtime path of "/home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/listener" to ""
+[49.642s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/voxel_filter_node
+[49.643s] -- Set non-toolchain portion of runtime path of "/home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/voxel_filter_node" to ""
+[49.643s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch
+[49.644s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/visualization.launch.xml
+[49.644s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/mapping.launch.py
+[49.644s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/realsense_demo.launch.xml
+[49.644s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/ground_truth_demo.launch.xml
+[49.644s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/traversability.launch.py
+[49.645s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/turtlesim3_waffle_demo.launch.xml
+[49.645s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/simple_demo.launch.xml
+[49.645s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/launch/starleth_kinect_demo.launch.xml
+[49.645s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config
+[49.645s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/costmap.yaml
+[49.646s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/robot_elevation_params.yaml
+[49.646s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors
+[49.646s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/kinect_nguyen_et_al.yaml
+[49.646s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/hokuyo_utm-30lx.yaml
+[49.646s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/fotonic_g45.yaml
+[49.647s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/velodyne_HDL-32E.yaml
+[49.647s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/primesense_carmine_109_short_range_uncalibrated.yaml
+[49.647s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/realsense_ZR300.yaml
+[49.647s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/perfect.yaml
+[49.647s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/realsense_d435.yaml
+[49.648s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/primesense_carmine_109_short_range_datasheet.yaml
+[49.648s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/sensor_processors/aslam.yaml
+[49.648s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/config/traversability_filters.yaml
+[49.648s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/grid_map_to_costmap_node
+[49.649s] -- Set non-toolchain portion of runtime path of "/home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/lib/elevation_mapping/grid_map_to_costmap_node" to ""
+[49.650s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/environment/library_path.sh
+[49.650s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/environment/library_path.dsv
+[49.650s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/ament_index/resource_index/package_run_dependencies/elevation_mapping
+[49.651s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/ament_index/resource_index/parent_prefix_path/elevation_mapping
+[49.651s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/environment/ament_prefix_path.sh
+[49.652s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/environment/ament_prefix_path.dsv
+[49.652s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/environment/path.sh
+[49.652s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/environment/path.dsv
+[49.652s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/local_setup.bash
+[49.652s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/local_setup.sh
+[49.652s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/local_setup.zsh
+[49.653s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/local_setup.dsv
+[49.653s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/package.dsv
+[49.653s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/ament_index/resource_index/packages/elevation_mapping
+[49.653s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/cmake/ament_cmake_export_include_directories-extras.cmake
+[49.654s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/cmake/ament_cmake_export_libraries-extras.cmake
+[49.654s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/cmake/ament_cmake_export_dependencies-extras.cmake
+[49.654s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/cmake/elevation_mappingConfig.cmake
+[49.654s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/cmake/elevation_mappingConfig-version.cmake
+[49.655s] -- Installing: /home/arz-1028/elevation_map/elevation_mapping_ros2/install/elevation_mapping/share/elevation_mapping/package.xml
+[49.657s] Invoked command in '/home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping' returned '0': AMENT_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr_ros:/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr:/home/arz-1028/deps/ugv_nav4d/build/install/share/rock/cmake/:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/arz-1028/elevation_map/elevation_mapping_ros2/install/kindr/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/arz-1028/elevation_map/elevation_mapping_ros2/build/elevation_mapping
